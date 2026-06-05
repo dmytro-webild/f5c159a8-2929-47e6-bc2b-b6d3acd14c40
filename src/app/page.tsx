@@ -60,7 +60,6 @@ export default function HomePage() {
           imageSrc="http://img.b2bpic.net/free-photo/miami-bayside-marketplace_23-2151599513.jpg"
           imageAlt="cinematic beachfront restaurant sunset"
           mediaAnimation="slide-up"
-          useInvertedBackground={false}
           imagePosition="right"
         />
       </div>
@@ -80,7 +79,7 @@ export default function HomePage() {
             {
               id: "cuisine",              title: "Fresh Coastal Cuisine",              description: "Savor authentic flavors crafted from the freshest local seafood and ingredients.",              tag: "Gourmet",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-chicken-with-cheese-plate-wood-board-spices-wooden-spoons-notepad-grey-table_140725-85352.jpg",              imageAlt: "Fresh coastal cuisine dish"},
             {
-              id: "family",              title: "Family Friendly Atmosphere",              description: "A welcoming environment perfect for all ages, creating cherished memories.",              tag: "Welcoming",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-kids-drinking-juice_23-2148910366.jpg?_wi=1",              imageAlt: "Family dining happily"},
+              id: "family",              title: "Family Friendly Atmosphere",              description: "A welcoming environment perfect for all ages, creating cherished memories.",              tag: "Welcoming",              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-kids-drinking-juice_23-2148910366.jpg",              imageAlt: "Family dining happily"},
           ]}
         />
       </div>
@@ -144,7 +143,7 @@ export default function HomePage() {
               imageSrc: "http://img.b2bpic.net/free-photo/pretty-blonde-woman-sitting-cafe_273609-5132.jpg",              imageAlt: "woman having coffee cafe"},
             {
               id: "4",              name: "David Miller",              role: "International Tourist",              company: "Global Explorers",              rating: 5,
-              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-kids-drinking-juice_23-2148910366.jpg?_wi=2",              imageAlt: "family dining beachfront restaurant"},
+              imageSrc: "http://img.b2bpic.net/free-photo/medium-shot-kids-drinking-juice_23-2148910366.jpg",              imageAlt: "family dining beachfront restaurant"},
             {
               id: "5",              name: "Sneha Reddy",              role: "Culinary Critic",              company: "TasteMakers",              rating: 5,
               imageSrc: "http://img.b2bpic.net/free-photo/chef-cooking-kitchen-while-wearing-professional-attire_23-2151208326.jpg",              imageAlt: "chef praising restaurant food"},
